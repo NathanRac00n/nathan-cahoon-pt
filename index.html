@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nathan Cahoon PT</title>
+<meta name="description" content="Personal training in Perth, WA with Nathan Cahoon. Strength and functional movement coaching built around your goals. Book a consultation online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a straight-talking strength coach: confident, warm, no hype, no invented claims.
+   IDEA: the loaded barbell on a quiet gym floor - the one object every client meets in session one.
+   PICTURE: a full-width barbell with plates drawn across the foot of a deep teal hero, resting on its floor shadow.
+   COLOUR and TYPE: deep teal ground, white text, charcoal and sand plates, one sand accent button; Inter Tight 800 for headlines, Inter for text.
+   LAYOUT: hero with nav, headline and booking button over the barbell; then why, about, how it works, a closing booking band and footer. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121414);--ink:light-dark(#1c1d1f,#ebeeed);--mut:light-dark(#5f6468,#a3aaa8);--line:light-dark(#e3e6e6,#2a2f2f);--pan:light-dark(#f4f6f5,#191d1d);
+--teal:#0f4f4a;--teal2:#0f6e68;--tealink:light-dark(#0f6e68,#5cc4b8);--sand:#d9c49a;--sand2:#efe3c8;--char:#24282b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(40px,7vw,72px);font-weight:800}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h3{font-size:21px;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:600 17px/1 Inter,sans-serif;text-decoration:none;white-space:nowrap;transition:transform .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+.btn.sand{background:var(--sand);color:#1d1a12}
+.btn.line{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55);color:#fff}
+.btn.teal{background:var(--teal2);color:#fff}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+/* hero */
+.hero{background:var(--teal);color:#fff;padding:0 max(5vw,18px);position:relative;overflow:clip}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1180px;margin:0 auto;padding:20px 0}
+.mark{font:800 20px/1 "Inter Tight",sans-serif;letter-spacing:-.01em;text-decoration:none}
+.mark span{color:var(--sand)}
+.hcopy{max-width:1180px;margin:0 auto;padding:clamp(36px,6vw,72px) 0 0}
+.hcopy h1{max-width:13ch}
+.hcopy p{max-width:44ch;margin-top:22px;font-size:clamp(18px,2vw,21px);color:#d5e6e3}
+.hcta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hnote{margin-top:14px;font-size:15px;color:#a9cdc8}
+.bar{display:block;width:100%;max-width:1180px;height:auto;margin:clamp(28px,5vw,56px) auto 0}
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
+.why div{border-top:3px solid var(--tealink);padding-top:18px}
+.why p{margin-top:10px;color:var(--mut)}
+.lede{max-width:56ch;margin-top:16px;color:var(--mut);font-size:19px}
+/* about */
+.about{background:var(--pan)}
+.agrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.agrid .txt p{margin-top:16px;max-width:60ch}
+.facts{display:grid;gap:14px}
+.fact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;padding:20px 22px;border-radius:16px;background:var(--bg);border:1px solid var(--line)}
+.fact b{font:800 clamp(40px,5vw,54px)/1 "Inter Tight",sans-serif;color:var(--tealink);letter-spacing:-.03em;white-space:nowrap}
+.fact span{font-weight:500;line-height:1.35}
+/* how */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;counter-reset:s}
+.step{position:relative;padding:0 24px 0 0}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--teal2);color:#fff;font:700 19px/1 "Inter Tight",sans-serif;margin-bottom:18px;position:relative;z-index:1}
+.step::after{content:"";position:absolute;top:22px;left:46px;right:0;height:2px;background:var(--line)}
+.step:last-child::after{display:none}
+.step p{margin-top:8px;color:var(--mut);max-width:32ch}
+/* closing band */
+.close{background:var(--teal);color:#fff;text-align:center}
+.close p{margin:14px auto 28px;max-width:46ch;color:#d5e6e3;font-size:19px}
+footer{padding:28px max(5vw,18px);border-top:1px solid var(--line);color:var(--mut);font-size:15px}
+.foot{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+.socials{display:flex;flex-wrap:wrap;gap:8px}
+.socials a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-weight:500}
+.socials a:hover{background:var(--pan)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media(max-width:820px){.why,.steps{grid-template-columns:minmax(0,1fr)}.why{gap:28px}.agrid{grid-template-columns:minmax(0,1fr)}.steps{gap:28px}.step::after{display:none}}
+@media(max-width:600px){.nav .btn{display:none}.hcta .btn{flex:1 1 100%}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <nav class="nav" aria-label="Main"><a class="mark" href="#top" id="top">Nathan Cahoon <span>PT</span></a><a class="btn sand sm" href="https://calendly.com/nathangrantcahoon/personal-training-consultation-nathan-cahoon-pt" target="_blank" rel="noopener">Book a consultation</a></nav>
+  <div class="hcopy">
+    <h1>Get stronger, move better, and keep it going.</h1>
+    <p>Personal training in Perth with a coach who has spent 17 years in strength and functional movement.</p>
+    <div class="hcta"><a class="btn sand" href="https://calendly.com/nathangrantcahoon/personal-training-consultation-nathan-cahoon-pt" target="_blank" rel="noopener">Book a consultation</a><a class="btn line" href="#how">How it works</a></div>
+    <p class="hnote">45 minutes. Pick a time online that suits you.</p>
+  </div>
+  <svg class="bar" viewBox="0 0 1180 210" role="img" aria-label="A loaded barbell resting on the floor">
+    <defs>
+      <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8ecec"/><stop offset=".5" stop-color="#9aa6a6"/><stop offset="1" stop-color="#5d6b6b"/></linearGradient>
+      <linearGradient id="pl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f3539"/><stop offset=".35" stop-color="#24282b"/><stop offset="1" stop-color="#15181a"/></linearGradient>
+      <linearGradient id="ps" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9dbb8"/><stop offset=".4" stop-color="#d9c49a"/><stop offset="1" stop-color="#b9a272"/></linearGradient>
+      <radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#062522" stop-opacity=".75"/><stop offset="1" stop-color="#062522" stop-opacity="0"/></radialGradient>
+      <g id="side">
+        <rect x="0" y="0" width="34" height="200" rx="9" fill="url(#pl)"/>
+        <rect x="3" y="6" width="3" height="188" rx="1.5" fill="#fff" opacity=".14"/>
+        <rect x="40" y="0" width="34" height="200" rx="9" fill="url(#pl)"/>
+        <rect x="43" y="6" width="3" height="188" rx="1.5" fill="#fff" opacity=".14"/>
+        <rect x="80" y="28" width="24" height="144" rx="7" fill="url(#ps)"/>
+        <rect x="83" y="34" width="2.5" height="132" rx="1.2" fill="#fff" opacity=".35"/>
+        <rect x="110" y="84" width="16" height="32" rx="4" fill="#c9d1d1"/>
+      </g>
+    </defs>
+    <ellipse cx="590" cy="203" rx="560" ry="10" fill="url(#sh)"/>
+    <rect x="40" y="94" width="1100" height="12" rx="6" fill="url(#bar)"/>
+    <rect x="270" y="94" width="640" height="12" fill="url(#bar)" opacity=".9"/>
+    <use href="#side" transform="translate(130 0)"/>
+    <use href="#side" transform="translate(1050 0) scale(-1 1)"/>
+    <rect x="22" y="90" width="26" height="20" rx="5" fill="#c9d1d1"/>
+    <rect x="1132" y="90" width="26" height="20" rx="5" fill="#c9d1d1"/>
+  </svg>
+</header>
+
+<main>
+  <section class="band" aria-labelledby="whyH">
+    <div class="wrap">
+      <h2 id="whyH">Coaching built around you</h2>
+      <p class="lede">No cookie-cutter programs. Your training starts with what you want and where you're at, then builds from there.</p>
+      <div class="why">
+        <div><h3>It starts with your goals</h3><p>Your first session is a proper conversation about what you want, your training history and any injuries, so your plan fits you from day one.</p></div>
+        <div><h3>Strength and movement first</h3><p>Programs built on the basics that last: lifting well, moving well and getting stronger week by week.</p></div>
+        <div><h3>Habits that stick</h3><p>Coaching covers what happens between sessions too, so you keep making progress long after the first few weeks.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band about" aria-labelledby="aboutH">
+    <div class="wrap agrid">
+      <div class="txt">
+        <h2 id="aboutH">About Nathan</h2>
+        <p>Nathan has spent 17 years in the fitness industry, from coaching clients on the gym floor to leading personal training teams across Perth.</p>
+        <p>For about ten years he has also taught the Certificate III and IV in Fitness, training new personal trainers. He holds a Bachelor of Psychological Science, which shapes how he coaches the habits behind lasting results.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>17 yrs</b><span>in the fitness industry, with a strength and functional movement background</span></div>
+        <div class="fact"><b>10 yrs</b><span>teaching the Certificate III and IV in Fitness to new trainers</span></div>
+        <div class="fact"><b>BPsychSc</b><span>Bachelor of Psychological Science</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how" aria-labelledby="howH">
+    <div class="wrap">
+      <h2 id="howH">How it works</h2>
+      <div class="steps">
+        <div class="step"><h3>Book online</h3><p>Choose a time for a 45-minute consultation. It takes about a minute.</p></div>
+        <div class="step"><h3>Meet and plan</h3><p>Talk through your goals, training history and any injuries, and see how you move.</p></div>
+        <div class="step"><h3>Start training</h3><p>Get a plan built for you and start your sessions with Nathan.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band close" aria-labelledby="closeH">
+    <div class="wrap">
+      <h2 id="closeH">Ready to start?</h2>
+      <p>Book a consultation and find out what training with Nathan looks like for you.</p>
+      <a class="btn sand" href="https://calendly.com/nathangrantcahoon/personal-training-consultation-nathan-cahoon-pt" target="_blank" rel="noopener">Book a consultation</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot">
+    <span>Nathan Cahoon PT · Personal training in Perth, WA</span>
+    <div class="socials" id="socials" aria-label="Follow Nathan"></div>
+    <span>© 2026 Nathan Cahoon PT</span>
+  </div>
+</footer>
+<script>
+{
+/* Social profiles: added as Nathan sets each one up. Only https links are shown. */
+const SOCIALS=[];
+const el=document.getElementById('socials');
+for(const [name,url] of SOCIALS){if(!/^https:\/\//.test(url))continue;const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent=name;el.appendChild(a)}
+if(!el.children.length)el.remove();
+}
+</script>
+</body>
+</html>
